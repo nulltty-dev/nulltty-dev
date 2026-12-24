@@ -5,7 +5,8 @@ Website for **Nulltty** (`nulltty.dev`) — an independent native software studi
 ## Structure
 
 - `public/index.html` — Terminal-inspired studio hub with live theme switching (Dracula, Tokyo Night, Catppuccin Mocha, Gruvbox Dark), interactive `/` CLI prompt, and cards for **Veneer** and **Titrate**.
-- `public/privacy/index.html` — App Store & Google Play privacy policy (`/privacy`).
+- `public/privacy/index.html` — Titrate privacy policy (`/privacy`).
+- `public/terms/index.html` — Titrate terms of service (`/terms`).
 - `public/support/index.html` — App support and contact page (`/support`).
 - `public/404.html` — Custom 404 page.
 - `public/_headers` — Security headers for static asset responses.
